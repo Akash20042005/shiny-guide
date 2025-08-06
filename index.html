@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="user.png">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="heading">
+            <h1><a href="#section1">Akash </a></h1>
+            <h1 style="color: aqua;">M</h1>
+        </div>
+        <ul>
+            <li><a href="#section1">Home</a></li>
+            <li><a href="#section2">About</a></li>
+            <li><a href="#section3">Education</a></li>
+            <li><a href="#section4">Contact</a></li>
+        </ul>
+        <p class="menu-icon"><i class="fa-solid fa-bars"></i></p>
+    </nav>
+
+    <div class="side-navbar">
+        <div class="side-popup">
+            <ul>
+                <li><a href="#section1">Home</a></li>
+                <li><a href="#section2">About</a></li>
+                <li><a href="#section3">Education</a></li>
+                <li><a href="#section4">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <section id="section1">
+        <div class="img-container">
+            <img src="myimage3.jpg" alt="">
+        </div>
+        <div class="Details">
+            <h1 style="color: white;font-size: 50px;">It's <span
+                    style="color: aqua;padding-left: 10px;filter: drop-shadow(30px 10px 4px #286b86);">Akash</span>
+            </h1>
+            <h2>I'm a <span style="color: aqua;"> Game Developer </span></h2>
+            <p style="width: 70%;text-align: center;margin-top: 15px;">I am Akash.I Studying BE Electronics And
+                Communication Engineering in Einstein College Of
+                Engineering,Tirunelveli.</p>
+            <p class="social-media"><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-facebook"></i><i
+                    class="fa-brands fa-twitter"></i></p>
+            <button class="contact-btn"><a href="#section4">Contact Me</a></button>
+        </div>
+    </section>
+
+    <section id="section2">
+        <div class="content">
+            <h1>About <span>Me</span></h1>
+            <h2 class="about">
+                BE Electronics And Communication Engineering
+            </h2>
+            <p>
+                I'm Akash, a passionate game developer with a strong interest in creating engaging and interactive games. I enjoy bringing ideas to life using C# and Unity, turning imagination into fun experiences for players.
+            </p>
+            <button class="readmore">Read More</button>
+        </div>
+        <div class="myimg">
+            <img src="myimage3.jpg" alt="">
+        </div>
+    </section>
+    <section id="section3">
+        <div class="education">
+            <h1>Educa<span style="color: aqua;">tion</span></h1>
+        </div>
+        <div class="edu-container">
+            <div class="container1">
+                <h2>BE. ECE</h2>
+                <p>Studied Bachelor of Engineering in Electronics and Communication at Einstein College of Engineering, Tirunelveli. Gained a solid foundation in technical concepts and problem-solving skills.</p>
+            </div>
+            
+            <div class="container2">
+                <h2>Game Developer</h2>
+                <p>I'm Akash, a passionate game developer focused on creating engaging 2D and 3D games. I enjoy turning creative ideas into fun and interactive player experiences.</p>
+            </div>
+            
+            <div class="container3">
+                <h2>Unity</h2>
+                <p>Unity is my primary game development engine, where I build interactive scenes and mechanics. I use it to develop cross-platform games with smooth performance and creative visuals.</p>
+            </div>
+            
+            <div class="container4">
+                <h2>C#</h2>
+                <p>I use C# as my main scripting language in Unity to create game logic, animations, and event handling. It helps me bring interactivity and life to my game projects.</p>
+            </div>
+            
+            <div class="container5">
+                <h2>C Programming</h2>
+                <p>C was the first programming language I learned, which helped me build a strong foundation in logic, syntax, and structure—essential for game development and beyond.</p>
+            </div>
+            
+            <div class="container6">
+                <h2>Flappy Bird Game 2D</h2>
+                <p>Developed a 2D Flappy Bird clone using Unity and C#. This project helped me understand game physics, collision detection, and scoring systems in real-time gameplay.</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="section4">
+        <div class="contactme">
+            <h1>Contact <span style="color: aqua;">Me</span></h1>
+        </div>
+        <div class="form">
+            <form action="">
+                <table>
+                    <tr>
+                        <td><input type="text" placeholder="Full Name" required></td>
+                    </tr>
+                    <tr>
+                        <td><input type="email" placeholder="Your Email" required></td>
+                    </tr>
+                    <tr>
+                        <td><input type="number" placeholder="Phone Number" required></td>
+                    </tr>
+                    <tr>
+                        <td><input type="subject" placeholder="Subject" required></td>
+                    </tr>
+                    <tr>
+                        <td><textarea name="" cols="30" rows="10" placeholder="Enter Message"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;"><button id="send-btn">Send Message</button></td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-media">
+            <i class="fa-brands fa-instagram"></i><i class="fa-brands fa-facebook"></i><i
+                class="fa-brands fa-twitter"></i>
+        </div>
+        <div class="footer-menu">
+            <ul>
+                <li><a href="#section1">Home</a></li>
+                <li><a href="#section2">About</a></li>
+                <li><a href="#section3">Education</a></li>
+                <li><a href="#section4">Contact</a></li>
+            </ul>
+        </div>
+        <p><i class="fa-regular fa-copyright"></i> Akash M | Reality Ends Here</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
